@@ -1,0 +1,110 @@
+/* Hey nerd, don't steal my stuff! you can look and maybe copy a bit if you wanna do something but don't know how to do it, but don't snatch my whole code! I put a lot of effort into making it! (Venice classic font by https://www.dafont.com/soixantedeux.d1425) */
+@font-face {
+  font-family: venice;
+  src: url(/general%20assets/fonts/VeniceClassic.ttf);
+}
+body {
+  background-image: url(139.png);
+  background-color: grey;
+  color: pink;
+  font-family: venice;
+  font-size: 1.3em;
+}
+@media only screen and (max-width: 639px) {
+  .main {
+  width: 85%;
+  min-width: 130px;
+  margin: auto;
+  border: 7px outset pink;
+  background-color: grey;
+  border-radius: 12px;
+    overflow-x: hidden; /* Disable horizontal scroll */
+
+  }
+  .mainNoSide {
+  width: 85%;
+  min-width: 130px;
+  margin: auto;
+  border: 7px outset pink;
+  background-color: grey;
+  border-radius: 12px;
+    overflow-x: hidden; /* Disable horizontal scroll */
+
+  }
+  .sidenav {
+  text-align: center;
+  width: 85%;
+  min-width: 130px;
+  margin: auto;
+  /*position: fixed; /* Fixed Sidebar (stay in place on scroll) */
+  z-index: 1; /* Stay on top */
+  border: 3px outset pink;
+  background-color: grey; /* Black */
+  overflow-x: hidden; /* Disable horizontal scroll */
+  overflow-y: hidden; /* Disable Vertical scroll */
+  padding-top: 5px;
+  border-radius: 12px;
+}
+}
+@media only screen and (min-width: 640px) {
+  .main {
+  width: 75%;
+  top: 8px;
+  margin: auto;
+  border: 7px outset pink;
+  background-color: grey;
+  margin-left: 174px;
+  border-radius: 15px;}
+
+.mainNoSide {
+  width: 75%;
+  top: 8px;
+  margin: auto;
+  border: 7px outset pink;
+  background-color: grey;
+  border-radius: 15px;
+}
+.sidenav {
+  width: 160px;
+  margin: auto;
+  position: fixed; /* Fixed Sidebar (stay in place on scroll) */
+  z-index: 1; /* Stay on top */
+  top: 8px;
+  left: 8px;
+  border: 4px outset pink;
+  background-color: grey; /* Black */
+  overflow-x: hidden; /* Disable horizontal scroll */
+  overflow-y: hidden; /* Disable Vertical scroll */
+  padding: 15px 3px;
+  border-radius: 15px;
+}
+}
+.sidenav a {
+  padding: 6px 8px 6px 10px;
+  text-decoration: none;
+  color: purple;
+}
+.sidenav a:hover {
+  color: #2A1E35;
+  background-color: pink;
+}
+.main a:hover {
+  color: #2A1E35;
+  background-color: pink;
+}
+.mainNoSide a:hover {
+  color: #2A1E35;
+  background-color: pink;
+}
+.blogbox {
+  width: 85%;
+  margin: auto;
+  margin-top:5px;
+  padding-left: 5%;
+  border: 3px inset cyan;
+  background-color: lightgrey;
+  color: #AA00BB;
+}
+.picframe {
+  border:3px outset gold; color:rgb(51,0,153); 
+}
