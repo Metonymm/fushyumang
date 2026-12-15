@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!-- In this project, you need to create a website about
+yourself using all of the skills you've learned in HTML.
+Your website must include:
+X 1) Style elements:
+    -Background color                                  X
+    -3 different text colors                           X
+    -Bold and Italics                                  X
+    -2 different classes                               X
+    -2 different IDs         　　　                    X
+    -2 different fonts                                 X
+X 2) Pictures
+    -5 pictures from wikipedia                         X
+    -alt, width, and height attributes                 X
+    -At least one should be a link to another website  X
+X 3) Links
+    -3 educational links                               X
+    -3 fun links                                       X
+    -3 internal links to different parts of your page  X
+X 4) Lists
+    -1 numerical list                                  X
+    -1 bulleted list                                   X
+X 5) Table
+    -Must be at least a 3 column, 3 row table          X
+6) Theme/Overall Organization
+    -Should be pleasing to look at 
+    -Content should make sense and be serious
+    -Code is organized, indented
+    
+-->
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Michael Carlisle - All About Me 2</title>
+        <style>
+            body {background-color:black;
+                color:rgb(147, 216, 237);
+                font-family:monospace;}
+            h2 {font-family:sans serif;}
+            a {color:rgb(39, 209, 133);}
+            table {background-color:white;
+                color:black;
+            }
+            .bold {font-weight:bold;}
+            .r{color:rgb(230, 75, 35);}
+            .g{color:rgb(136,138,48);}
+            .y{color:rgb(221,190,122);}
+            .b{color:black;}
+        </style>
+    </head>
+    <body>
+        <h1>Hi, I'm Michael Carlisle</h1>
+        
+        <em><p>Quick links:</p>
+        <ol>
+            <li><a href="#seg1"> "Who am I?</a><br></li>
+            <li><a href="#seg2">"Hobbies/Likes"</a><br></li>
+            <li><a href="#seg3">School/Education</a><br></li>
+            <li><a href="#seg4">Mario Pixel Art</a><br></li>
+            <li><a href="#seg5">Closing</a></li>
+        </ol></em>
+        
+        <h2 id="seg1">Who Am I?</h2>
+        <p>I'm an 8th grader at Moore Middle School who's very interested in computers, that's who I am.</p>
+        <h2 id="seg2">Hobbies/Likes</h2>
+            <p>here are some of my favorite things:</p>
+            
+            <ul>
+            <li> <em><a href="https://www.clockworkpi.com/">ClockworkPi</a></em> | Some pretty cool tech</li>
+            
+            <a href="https://www.clockworkpi.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Clockwork_GameShell_%2830287615107%29.png/800px-Clockwork_GameShell_%2830287615107%29.png" height="156" alt="The mainboard of the Clockwork Gameshell, showing of an Allwinner R16-J SoC"></a>
+            
+            <li><em><a href="http://silph.co/">Silph.co</a></em> | Art from the gameboy Pokemon games (different one every time you load the page)</li>
+            <li><em><a href="https://www.coolmathgames.com/">Coolmath Games</a></em> | The savior of many boring days</li>
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a0/Coolmath_Games_logo.svg/438px-Coolmath_Games_logo.svg.png" width="438" alt="Coolmath games logo">
+            </ul>
+            
+        <h2 id="seg3">School/Education</h2>
+            <p>What I like about school is that I can hang out with my friends, but what I don't like is that my social studies class gives me <em>LOTS</em> of homework. <br>
+                <br> Here are some educational sites I use:
+            </p>
+            <table>
+                <thead>
+                <tr>
+                    <th>Website</th>
+                    <th>Topics</th>
+                    <th>Rating</th>
+                    </tr>
+                </thead>
+                <body>
+                    <tr>
+                        <td><a href="https://www.khanacademy.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Khan_Academy_logo_%282018%29.svg/512px-Khan_Academy_logo_%282018%29.svg.png" height="22" alt="Khan Academy logo and hyperlink"></a></td>
+                        <td>Computer Science</td>
+                        <td class="bold">9/10</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://www.deltamath.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Font_Awesome_5_solid_graduation-cap.svg/300px-Font_Awesome_5_solid_graduation-cap.svg.png" height="22" alt="Picture of a graduation cap, DeltaMath's logo">Delta Math</a></td>
+                        <td>Math</td>
+                        <td class="bold">8/10</td>
+                    </tr>
+                    <tr>
+                        <td><a href="https://learning.amplify.com/curriculum/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Amplify_Education_logo.svg/320px-Amplify_Education_logo.svg.png" height="22" alt="Amplify Education logo and hyperlink"></a></td>
+                        <td>Science</td>
+                        <td class="bold">6/10</td>
+                    </tr>
+                </body>
+            </table>
+        <h2 id="seg4"> Mario Pixel Art</h2>
+        
+        ████████<a class="r">██████████</a>████████<br>
+        
+        ██████<a class="r">██████████████████</a>██<br>
+        
+        ████<a class="g">██████</a><a class="y">████</a><a class="g">██</a><a class="y">████</a>██████<br>
+        
+        ██<a class="g">██</a><a class="y">██</a><a class="g">██</a><a class="y">██████</a><a class="g">██</a><a class="y">████████</a>██<br>
+        
+        ██<a class="g">██</a><a class="y">██</a><a class="g">████</a><a class="y">██████</a><a class="g">██</a><a class="y">████████</a><br>
+        
+        ██<a class="g">████</a><a class="y">████████</a><a class="g">██████████</a>██<br>
+        
+        ██████<a class="y">████████████████</a>████<br>
+        
+        ████<a class="g">████</a><a class="r">██</a><a class="g">████████</a>████████<br>
+        
+        ██<a class="g">██████</a><a class="r">██</a><a class="g">████</a><a class="r">██</a><a class="g">██████████</a><br>
+        
+        <a class="g">████████</a><a class="r">████████</a><a class="g">██████████</a><br>
+        
+        <a class="y">████</a><a class="g">██</a><a class="r">██</a><a class="y">██</a><a class="r">████</a><a class="y">██</a><a class="r">██</a><a class="g">██</a><a class="y">██████</a><br>
+        
+        <a class="y">██████</a><a class="r">████████████</a><a class="y">████████</a><br>
+        
+        <a class="y">████</a><a class="r">████████████████</a><a class="y">██████</a><br>
+        
+        ████<a class="r">████████</a>██<a class="r">████████</a>████<br>
+        
+        ██<a class="g">████████</a>██████<a class="g">████████</a>██<br>
+        
+        <a class="g">██████████</a>██████<a class="g">██████████</a><br>
+        
+        <h2 id="seg5">Closing</h2>
+        
+        <p>Hope you enjoyed my webpage!</p>
+        
+<a href="#seg1">Back to top</a>
+    </body>
+</html>
