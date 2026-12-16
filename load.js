@@ -1,3 +1,3 @@
 $(function(){
-      $("#sidenav").load("/sidenav.html"); 
+      $("#sidenav").load("sidenav.html"); 
 });
