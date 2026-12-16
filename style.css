@@ -4,8 +4,8 @@
   src: url(/general%20assets/fonts/VeniceClassic.ttf);
 }
 body {
-  background-image: url(139.png);
-  background-color: grey;
+  background-image: url(assets/argyle.png);
+  background-color: #5ba7ba;
   color: pink;
   font-family: venice;
   font-size: 1.3em;
