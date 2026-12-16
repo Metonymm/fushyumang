@@ -21,16 +21,6 @@ body {
     overflow-x: hidden; /* Disable horizontal scroll */
 
   }
-  .mainNoSide {
-  width: 85%;
-  min-width: 130px;
-  margin: auto;
-  border: 7px outset pink;
-  background-color: grey;
-  border-radius: 3px;
-    overflow-x: hidden; /* Disable horizontal scroll */
-
-  }
   .sidenav {
   text-align: center;
   width: 85%;
@@ -54,49 +44,40 @@ body {
   border: 7px outset #DDCFCC;
   background-color: #111111;
   background-image: url(assets/check.png);
-  margin-left: 174px;
+  margin-left: 196px;
   border-radius: 3px;}
 
-.mainNoSide {
-  width: 75%;
-  top: 8px;
-  margin: auto;
-  border: 7px outset pink;
-  background-color: grey;
-  border-radius: 3px;
-}
 .sidenav {
-  width: 160px;
+  width: 180px;
   margin: auto;
   position: fixed; /* Fixed Sidebar (stay in place on scroll) */
   z-index: 1; /* Stay on top */
-  top: 8px;
-  left: 8px;
-  border: 4px outset pink;
-  background-color: #DDCFCC;
+  top: 0px;
+  left: 0px;
+  bottom: 0px;
+  border-right: 6px outset hotpink;
+  background-color: yellowgreen;
   background-image: url(assets/check.png);
   overflow-x: hidden; /* Disable horizontal scroll */
   overflow-y: hidden; /* Disable Vertical scroll */
   padding: 15px 3px;
-  border-radius: 2px;
 }
 }
 .sidenav a {
   padding: 6px 8px 6px 10px;
   text-decoration: none;
-  color: purple;
+  color: #111111;
 }
 .sidenav a:hover {
-  color: #2A1E35;
-  background-color: pink;
+  color: #DDCFCC;
+  background-color: #111111;
+}
+.main a {
+  color:hotpink;
 }
 .main a:hover {
-  color: #2A1E35;
-  background-color: pink;
-}
-.mainNoSide a:hover {
-  color: #2A1E35;
-  background-color: pink;
+  color: #eedfdd;
+  background-color: hotpink;
 }
 .blogbox {
   width: 85%;
