@@ -15,10 +15,12 @@ body {
   width: 85%;
   min-width: 130px;
   margin: auto;
-  border: 7px outset pink;
-  background-color: grey;
+  border: 7px outset #DDCFCC;
+  background-color: #111111;
+  background-image: url(assets/check.png);
   border-radius: 3px;
-    overflow-x: hidden; /* Disable horizontal scroll */
+  overflow-x: hidden; /* Disable horizontal scroll */
+  padding: 15px 30px 30px 30px;
 
   }
   .sidenav {
@@ -28,8 +30,9 @@ body {
   margin: auto;
   /*position: fixed; /* Fixed Sidebar (stay in place on scroll) */
   z-index: 1; /* Stay on top */
-  border: 3px outset pink;
-  background-color: grey; /* Black */
+  border-right: 6px outset hotpink;
+  background-color: yellowgreen;
+  background-image: url(assets/check.png);
   overflow-x: hidden; /* Disable horizontal scroll */
   overflow-y: hidden; /* Disable Vertical scroll */
   padding-top: 5px;
