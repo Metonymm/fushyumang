@@ -1,7 +1,7 @@
 /* Hey nerd, don't steal my stuff! you can look and maybe copy a bit if you wanna do something but don't know how to do it, but don't snatch my whole code! I put a lot of effort into making it! (Venice classic font by https://www.dafont.com/soixantedeux.d1425) */
-@font-face {
-  font-family: venice;
-  src: url(/general%20assets/fonts/VeniceClassic.ttf);
+@font-face {                  
+font-family: 'Glacier';
+src: url(assets/Glacier-Regular.woff) format('woff');
 }
 body {
   background-image: url(assets/argyle.png);
