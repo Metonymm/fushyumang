@@ -45,7 +45,9 @@ body {
   background-color: #111111;
   background-image: url(assets/check.png);
   margin-left: 196px;
-  border-radius: 3px;}
+  border-radius: 3px;
+  padding: 15px 30px 30px 30px;
+  }
 
 .sidenav {
   width: 180px;
